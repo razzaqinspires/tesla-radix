@@ -1,0 +1,52 @@
+{
+  "name": "tesla-radix",
+  "version": "4.5.1-Hyperion",
+  "description": "Autonomous Meta-Cognitive AI System with Self-Healing Capabilities",
+  "main": "boot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node boot.js",
+    "dev": "nodemon boot.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "clean": "rm -rf database/ session/ node_modules/",
+    "maintenance": "node scripts/maintenance.js"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "ai",
+    "autonomous",
+    "meta-cognitive",
+    "swarm-intelligence",
+    "self-healing"
+  ],
+  "author": "TESLA RADIX CORP",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.3",
+    "@google/generative-ai": "^0.21.0",
+    "@whiskeysockets/baileys": "^6.7.9",
+    "axios": "^1.7.9",
+    "canvas": "^3.1.0",
+    "chalk": "^5.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "groq-sdk": "^0.9.1",
+    "instagram-private-api": "^1.45.3",
+    "level": "^8.0.0",
+    "localtunnel": "^2.0.2",
+    "moment": "^2.30.1",
+    "openai": "^4.80.0",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+database/
+logs/
+*.log
+tesla_radix_session/
+instagram_session.json
+.env
+*.tmp
+.DS_Store
